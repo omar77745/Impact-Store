@@ -1,0 +1,189 @@
+
+body {
+  margin: 0;
+  padding: 0;                /* removed the 50px that was shrinking your navbar */
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  background-image: url("Pages Backgrounds/Sign In Page BG.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #14251E;
+ 
+}
+
+
+/* The black bar that sits across the top of the page */
+header {
+  height:100px;  
+  background: #111;
+  width: 100%;              
+}
+
+/* The box inside the navbar that holds the logo and the links */
+.shared-nav-bar {
+  max-width: 100%;           
+  height: 100%;               
+  margin: 0 auto;              
+  padding: 0 60px;             
+  display: flex;               /* puts the logo and links side by side */
+  justify-content: space-between;  /* logo goes far left, links go far right */
+  align-items: center;         /* centers the logo and links vertically */
+}
+
+/* The "Impact Store" text on the left */
+.shared-nav-bar a {
+  color: #a4a878;                
+  font-size: 28px;            
+  font-weight: bold;           
+  letter-spacing: 1px;         /* small space between each letter */
+  text-decoration: none;       /* removes the default link underline */
+}
+
+.shared-nav-bar a:hover{
+  color: #aaa;               /* optional hover effect */
+}
+
+/* The group that holds Home, Products, Sign In, etc. */
+.shared-nav-bar-links {
+  display: flex;               
+  gap: 22px;                   
+}
+
+/* Each individual link inside the group */
+.shared-nav-bar-links a {
+  color: white;              
+  text-decoration: none;       
+  font-size: 20px;            
+}
+
+/* What a link looks like when the mouse is over it */
+.shared-nav-bar-links a:hover {
+  color: #aaa;                
+}
+
+/* SIGN IN BOX */
+#main-content {
+  background-color: #3f6529;
+  max-width: 500px;             
+  margin: 150px auto;         
+  padding: 30px;
+  border-radius: 10px;
+}
+
+h1 {
+  color: #DDE5D8;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+p {
+  color: #b6c5b8;
+  font-size: 17px;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.form-group{
+  padding: 7px;
+}
+
+.form-group > label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group > input[type="email"],[type="password"]{
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 0;
+  cursor: text;
+}
+
+.form-group > .remember-me{
+  display: inline;
+  
+
+}
+
+
+
+button {
+  background-color: #A6B59A;
+  color: #14251E;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+
+
+#main-content a {
+  color: #0004ff;
+  font-weight: bold;
+}
+
+#main-content a:hover {
+  color: #ffffff;                /* optional hover effect */
+}
+
+
+footer{
+  background: #111;  
+  width: 100%;
+  padding: 30px 0;
+  bottom: 0;
+  position: fixed;         /* keeps the element stuck to the screen */
+  
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+}
+
+.footer a{
+  color: #a4a878;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.footer a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+.footer-links{
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 0;
+}
+
+.footer-links a{
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-links a:hover{
+  color: #aaa;                
+}
+
+.footer-copyright p{
+  color: #b6c5b8;            
+  font-size: 20px;
+  margin: 0;
+}

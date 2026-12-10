@@ -1,0 +1,38 @@
+Team #6 - E-Commerce Final Project
+==================================
+
+1)
+Name: Omar Ahmed Hosny
+ID: 512400718
+Role: Team Leader
+Work: Products page + Shared Nav bar (HTML & CSS)
+
+2)
+Name: Rawan Waleed Talaat
+ID: 512400414
+Work: Home page (HTML & CSS)
+
+3)
+Name: Rawan Essam Mohamed Tawfik
+ID: 512400409
+Work: Sign in page (HTML & CSS)
+
+4)
+Name: Raneem Essam Mohammed
+ID: 512497979
+Work: Sign up page (HTML)
+
+5)
+Name: Mai Emad El-Din Abdel Aleem Abd El Aal Nasr
+ID: 512497794
+Work: Sign in page (CSS)
+
+6)
+Name: Tasneem Hazem
+ID: 512497464
+Work: My cart page (HTML & CSS)
+
+7)
+Name: Zyad Ahmed Mostafa Ezz Eldin
+ID: 512496423
+Work: My profile page (HTML & CSS)

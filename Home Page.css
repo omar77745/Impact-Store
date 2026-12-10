@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    color: #eeeeDF;
+    background-image: url("Pages Backgrounds/Home Page BG.png");   /* your image file name */
+    background-size: cover;                    /* image fills the whole screen */
+    background-position: center;               /* keeps the middle of the image visible */
+    background-repeat: no-repeat;              /* do not tile the image */
+    background-attachment: fixed;              /* image stays still when you scroll */
+    background-color: #262D27;                 /* shows if the image fails to load */
+
+}
+
+header {
+  background: #111;          /* the black bar */
+  height: 100px;
+  width: 100%;
+}
+
+.shared-nav-bar {
+  max-width: 100%;         /* keeps content from stretching too wide */
+  height: 100%;
+  margin: 0 auto;            /* centers the content */
+  padding: 0 60px;
+  display: flex;
+  justify-content: space-between;  /* logo left, links right */
+  align-items: center;             /* vertically centers everything */
+}
+
+.shared-nav-bar a {
+  color:  #a4a878;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.shared-nav-bar a:hover{
+  color: #aaa;               /* optional hover effect */
+}
+
+.shared-nav-bar-links {
+  display: flex;
+  gap: 22px;                 /* space between links */
+}
+
+.shared-nav-bar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.shared-nav-bar-links a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+
+
+
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #202317;
+    color: #eeeeDF;
+}
+
+.navbar {
+    background-color: #171a12;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar h2 {
+    color: #a4a878;
+    display: inline;
+    margin-right: 35px; /* Adds space on the right side */
+}
+
+.navbar a {
+    color: #eeeeDF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+.navbar a:hover {
+    color: #a4a878;
+}
+
+.home {
+    background-image: url("attack-background.png"); /* Adds an image as a background */
+    background-size: cover; /* Makes the image cover the whole section */
+    background-position: center; /* Places the image in the center */
+    padding: 100px 40px;
+    color: white;
+}
+
+.home h3 {
+    color: #d9d7b1;
+    font-size: 24px;
+}
+
+.home h1 {
+    color: #a4a878;
+    font-size: 48px;
+    margin-bottom: 10px; /* Adds space below the heading */
+}
+
+.home p {
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #929766;
+    color: #171a12;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 15px; /* Adds space above the button */
+}
+
+.about {
+    background-color: #303524;
+    padding: 30px;
+    text-align: center;
+}
+
+.collection {
+    background-color: #24291d;
+    padding: 30px;
+    text-align: center;
+}
+
+.product {
+    display: inline-block;
+    background-color: #3a402c;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    vertical-align: top; /* Aligns the products from the top */
+}
+
+.product img {
+    width: 100%;
+    height: 170px; /* Sets the image height */
+}
+
+.product h3 {
+    color: #d9d7b1;
+}
+
+.contact {
+    background-color: #303524;
+    padding: 25px;
+    text-align: center;
+}
+
+footer {
+  background: #111;            /* same black as the  shared nav bar */
+  width: 100%;
+  padding: 30px 0;             /* space above and below the content */
+}
+
+/* Holds everything inside the footer */
+.footer {
+  display: flex;
+  justify-content: space-between;  /* logo left, links middle, copyright right */
+  align-items: center;             /* centers everything vertically */
+  padding: 0 60px;                 /* same side spacing as the navbar */
+}
+
+/* "Impact Store" text */
+.footer a {
+  color: #a4a878;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.footer a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+/* The group of links */
+.footer-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+.footer-links a:hover {
+  color: #aaa;                
+}
+
+
+/* Copyright text */
+#footer-copyright p{
+  color: #b6c5b8;            
+  font-size: 20px;
+  margin: 0;
+  font-weight: bolder 
+}
+

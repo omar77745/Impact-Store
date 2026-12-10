@@ -1,0 +1,219 @@
+body {
+    background-image: url("Pages Backgrounds/My Profile Page BG.png");   /* your image file name */
+    background-size: cover;                    /* image fills the whole screen */
+    background-position: center;               /* keeps the middle of the image visible */
+    background-repeat: no-repeat;              /* do not tile the image */
+    background-attachment: fixed;              /* image stays still when you scroll */
+    background-color: #262D27;                 /* shows if the image fails to load */
+    font-family:  'Courier New', Courier, monospace;
+    margin: 0;  
+}
+
+header {
+  height:100px;  
+  background: #111;
+  width: 100%;              
+}
+
+/* The box inside the navbar that holds the logo and the links */
+.shared-nav-bar {
+  max-width: 100%;           
+  height: 100%;               
+  margin: 0 auto;              
+  padding: 0 60px;             
+  display: flex;               /* puts the logo and links side by side */
+  justify-content: space-between;  /* logo goes far left, links go far right */
+  align-items: center;         /* centers the logo and links vertically */
+}
+
+/* The "Impact Store" text on the left */
+.shared-nav-bar a {
+  color: #a4a878;                
+  font-size: 28px;            
+  font-weight: bold;           
+  letter-spacing: 1px;         /* small space between each letter */
+  text-decoration: none;       /* removes the default link underline */
+}
+
+.shared-nav-bar a:hover{
+  color: #aaa;               /* optional hover effect */
+}
+
+/* The group that holds Home, Products, Sign In, etc. */
+.shared-nav-bar-links {
+  display: flex;               
+  gap: 22px;                   
+}
+
+/* Each individual link inside the group */
+.shared-nav-bar-links a {
+  color: white;              
+  text-decoration: none;       
+  font-size: 20px;            
+}
+
+/* What a link looks like when the mouse is over it */
+.shared-nav-bar-links a:hover {
+  color: #aaa;                
+}
+
+
+
+
+
+
+footer{
+  background: #111;  
+  width: 100%;
+  padding: 30px 0;
+  bottom: 0;
+  position: fixed;         /* keeps the element stuck to the screen */
+  
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+}
+
+.footer a{
+  color: #a4a878;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.footer a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+.footer-links{
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 0;
+}
+
+.footer-links a{
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-links a:hover{
+  color: #aaa;                
+}
+
+#footer-copyright p{
+  color: #b6c5b8;            
+  font-size: 20px;
+  margin: 0;
+  font-weight: bolder 
+}
+
+
+
+
+
+
+
+
+#main-content {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #1f5900;
+    margin: 30px auto;
+    max-width: 1000px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#profile-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#profile-header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+#profile-header p {
+    margin: 3px 0;
+}
+
+.small {
+    font-size: 13px;
+    color: rgb(62, 151, 15);
+}
+
+#avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #065e1e;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 18px;
+    border-bottom: 2px solid #2c0085;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group > input[type="text"], input[type="email"], select, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.form-group > label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.inline-label {
+    display: inline !important;
+    margin-right: 10px;
+}
+
+#profile-form > button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: white;
+    background-color: #233f06;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f3eefb;
+}
