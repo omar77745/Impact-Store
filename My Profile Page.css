@@ -1,5 +1,5 @@
 body {
-    background-image: url("Pages Backgrounds/My Profile Page BG.png");   /* your image file name */
+    background-image: url("My Profile Page BG.png");   /* your image file name */
     background-size: cover;                    /* image fills the whole screen */
     background-position: center;               /* keeps the middle of the image visible */
     background-repeat: no-repeat;              /* do not tile the image */
