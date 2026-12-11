@@ -1,0 +1,119 @@
+body {
+    background-image: url("Pages Backgrounds/Abou Page BG.jpeg");   /* your image file name */
+    background-size: cover;                    /* image fills the whole screen */
+    background-position: center;               /* keeps the middle of the image visible */
+    background-repeat: no-repeat;              /* do not tile the image */
+    background-attachment: fixed;              /* image stays still when you scroll */
+    background-color: #262D27;                 /* shows if the image fails to load */
+    font-family:  'Courier New', Courier, monospace;
+    margin: 0;                                   /* removes the default margin around the page */
+}
+
+
+
+header {
+  background: #111;          /* the black bar */
+  height: 100px;
+  width: 100%;
+}
+
+.shared-nav-bar {
+  max-width: 100%;         /* keeps content from stretching too wide */
+  height: 100%;
+  margin: 0 auto;            /* centers the content */
+  padding: 0 60px;
+  display: flex;
+  justify-content: space-between;  /* logo left, links right */
+  align-items: center;             /* vertically centers everything */
+}
+
+.shared-nav-bar a {
+  color:  #a4a878;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.shared-nav-bar a:hover{
+  color: #aaa;               /* optional hover effect */
+}
+
+.shared-nav-bar-links {
+  display: flex;
+  gap: 22px;                 /* space between links */
+}
+
+.shared-nav-bar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.shared-nav-bar-links a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+
+footer {
+  background: #111;            /* same black as the  shared nav bar */
+  width: 100%;
+  padding: 30px 0;             /* space above and below the content */
+}
+
+
+.images{
+    display: flex;
+}
+
+
+
+
+
+/* Holds everything inside the footer */
+.footer {
+  display: flex;
+  justify-content: space-between;  /* logo left, links middle, copyright right */
+  align-items: center;             /* centers everything vertically */
+  padding: 0 60px;                 /* same side spacing as the navbar */
+}
+
+/* "Impact Store" text */
+.footer a {
+  color:#a4a878;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  text-decoration: none;     /* removes the default link underline */
+}
+
+.footer a:hover {
+  color: #aaa;               /* optional hover effect */
+}
+
+/* The group of links */
+.footer-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+.footer-links a:hover {
+  color: #aaa;                
+}
+
+
+/* Copyright text */
+#footer-copyright p{
+  color: #b6c5b8;            
+  font-size: 20px;
+  margin: 0;
+  font-weight: bolder 
+}
